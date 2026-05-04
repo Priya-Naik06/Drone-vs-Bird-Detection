@@ -1,0 +1,269 @@
+.fs-custom {
+    font-size: 20px;
+}
+
+.fs-custom-2 {
+    font-size: 16px;
+}
+
+.fs-small {
+    font-size: 13px;
+}
+
+.blur-filter {
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(3px);
+    background-color: #ffffff28;
+}
+
+.container-jflex {
+    display: flex;
+    justify-content: center;
+}
+
+.container-aflex {
+    display: flex;
+    align-items: center;
+}
+
+.container-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hover-card {
+    position: relative;
+    transition: top 0.5s !important;
+    top: 0;
+}
+
+.hover-card:hover {
+    top: -15px;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+}
+
+.hover-scale {
+    transform: scale(1.00);
+    transition: all 0.5s;
+}
+
+.hover-scale:hover {
+    transform: scale(1.05);
+    transition: all 0.5s;
+}
+
+.card-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.card-red {
+    background: linear-gradient(to right, #ff0000, #ff6666);
+    color: #fff;
+}
+
+.card-green {
+    background: linear-gradient(to right, #00ff00, #66ff66);
+    color: #000;
+}
+
+.card-blue {
+    background: linear-gradient(to right, #0000ff, #6666ff);
+    color: #fff;
+}
+
+.card-purple {
+    background: linear-gradient(to right, #9B5DE5, #a575df);
+    color: #fff;
+}
+
+.card-orange {
+    background: linear-gradient(to right, #FF7F50, #FFA500);
+    color: #fff;
+}
+
+.bg-primary {
+    background-color: #007bff !important;
+}
+
+.bg-primary-dark {
+    background-color: #0a65c7 !important;
+}
+
+
+.my-container {
+    position: relative;
+    width: 800px;
+    height: 500px;
+    margin: 20px;
+    min-width: 360px;
+}
+
+.bluebg {
+    top: 40px;
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 420px;
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 5px 45px rgba(0, 0, 0, 0.15);
+}
+
+.bluebg .box {
+    position: relative;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.bluebg .box h2 {
+    color: #fff;
+    font-size: 1.2em;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.bluebg .box button {
+    cursor: pointer;
+    padding: 10px 20px;
+    background: #fff;
+    color: #333;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.formBx {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    background: #fff;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 45px rgba(0, 0, 0, 0.25);
+    transition: 0.5s ease-in-out;
+    overflow: hidden;
+}
+
+.formBx.active {
+    left: 50%;
+}
+
+.formBx .form {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    padding: 50px;
+    transition: 0.5s;
+}
+
+.formBx .signinForm {
+    transition-delay: 0.25s;
+}
+
+.formBx.active .signinForm {
+    left: -100%;
+    transition-delay: 0s;
+}
+
+.formBx .signupForm {
+    left: 100%;
+    transition-delay: 0s;
+}
+
+.formBx.active .signupForm {
+    left: 0;
+    transition-delay: 0.25s;
+}
+
+.formBx .form form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.formBx .form form h3 {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    color: #333;
+    font-weight: 500;
+}
+
+.formBx .form input {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 10px;
+    outline: none;
+    font-size: 16px;
+    border: 1px solid #333;
+}
+
+.formBx .form input[type="submit"] {
+    background: #03a9f4;
+    border: none;
+    color: #fff;
+    max-width: 100px;
+    cursor: pointer;
+}
+
+.formBx.active .signupForm input[type="submit"] {
+    background: #f43648;
+}
+
+.formBx .form form .forgot {
+    color: #333;
+}
+
+@media (max-width: 991px) {
+    .my-container {
+        max-width: 400px;
+        height: 650px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .my-container .bluebg {
+        top: 0;
+        height: 100%;
+    }
+
+    .formBx {
+        width: 100%;
+        height: 500px;
+        top: 0;
+        box-shadow: none;
+    }
+
+    .bluebg .box {
+        width: 100%;
+        position: absolute;
+        height: 150px;
+        bottom: 0;
+    }
+
+    .box.signin {
+        top: 0;
+    }
+
+    .formBx.active {
+        left: 0;
+        top: 150px;
+    }
+}
